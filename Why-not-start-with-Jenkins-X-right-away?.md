@@ -20,5 +20,5 @@ Which can be fragile in certain environment like China.
 
 # Action
 
-Intead of go with JenkinsX directlly, picking the tools abstracted by it, like Jenkins, Skaffold, etc, to start light.
+Intead of go with JenkinsX directly, picking the tools abstracted by it, like Jenkins, Skaffold, etc, to start light.
 
