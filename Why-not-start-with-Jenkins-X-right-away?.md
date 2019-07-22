@@ -1,6 +1,6 @@
 # Introduction
 
-Yesterday I was playing/fighting with JenkinsX set up on a k8s cluster (China environment) according to this [link](https://jenkins-x.io/getting-started/install-on-cluster/).
+Yesterday I was playing/fighting with JenkinsX set up on a playground k8s cluster (China environment) according to this [link](https://jenkins-x.io/getting-started/install-on-cluster/).
 
 Take this command `jx compliance run` for example, which is used to check the Jenkins X compliance of the   the playground cluster.
 
